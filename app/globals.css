@@ -5,11 +5,11 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-  
-  --color-priority-p0: #22c55e; /* green-500 */
-  --color-priority-p1: #eab308; /* yellow-500 */
-  --color-priority-p2: #f97316; /* orange-500 */
-  --color-priority-p3: #ef4444; /* red-500 */
+
+  --color-priority-p0: #22c55e;
+  --color-priority-p1: #eab308;
+  --color-priority-p2: #f97316;
+  --color-priority-p3: #ef4444;
 }
 
 :root {

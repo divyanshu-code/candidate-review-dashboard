@@ -9,9 +9,9 @@ import { toggleCompareSelection, clearComparison } from '@/redux/slices/comparis
 export default function ComparisonMode() {
   const dispatch = useDispatch();
   const [isOpen, setIsOpen] = useState(false);
-  
+
   const selectedIds = useSelector(state => state.comparison.selectedCandidateIds);
-  const candidates = useSelector(state => 
+  const candidates = useSelector(state =>
     state.candidates.candidates.filter(c => selectedIds.includes(c.id))
   );
 
@@ -75,7 +75,7 @@ export default function ComparisonMode() {
               className="absolute inset-0 bg-black/60 backdrop-blur-sm"
               onClick={() => setIsOpen(false)}
             />
-            
+
             <motion.div
               initial={{ opacity: 0, scale: 0.95, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -102,7 +102,7 @@ export default function ComparisonMode() {
                     aria-label="Close comparison"
                   >
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
                     </svg>
                   </button>
                 </div>
@@ -120,11 +120,11 @@ export default function ComparisonMode() {
                           className="absolute top-4 right-4 text-gray-400 hover:text-red-500 transition-colors p-1"
                           title="Remove from comparison"
                         >
-                           <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
-                           </svg>
+                          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                          </svg>
                         </button>
-                        
+
                         <div className="w-16 h-16 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xl font-bold border-4 border-white shadow-sm">
                           {candidate.avatarInitials}
                         </div>
@@ -139,20 +139,20 @@ export default function ComparisonMode() {
 
                       {/* Card Metrics */}
                       <div className="flex flex-col divide-y divide-gray-100">
-                        <MetricRow 
-                          label="Assignment Score" 
-                          value={candidate.assignmentScore} 
-                          isHighest={hasMultiple && candidate.assignmentScore === maxScores.assignmentScore} 
+                        <MetricRow
+                          label="Assignment Score"
+                          value={candidate.assignmentScore}
+                          isHighest={hasMultiple && candidate.assignmentScore === maxScores.assignmentScore}
                         />
-                        <MetricRow 
-                          label="Video Score" 
-                          value={candidate.videoScore} 
-                          isHighest={hasMultiple && candidate.videoScore === maxScores.videoScore} 
+                        <MetricRow
+                          label="Video Score"
+                          value={candidate.videoScore}
+                          isHighest={hasMultiple && candidate.videoScore === maxScores.videoScore}
                         />
-                        <MetricRow 
-                          label="ATS Score" 
-                          value={candidate.atsScore} 
-                          isHighest={hasMultiple && candidate.atsScore === maxScores.atsScore} 
+                        <MetricRow
+                          label="ATS Score"
+                          value={candidate.atsScore}
+                          isHighest={hasMultiple && candidate.atsScore === maxScores.atsScore}
                         />
                       </div>
                     </div>
@@ -176,7 +176,7 @@ function MetricRow({ label, value, isHighest }) {
       <div className="flex items-center gap-2">
         <span className={`text-lg font-bold ${isHighest ? 'text-green-700' : 'text-gray-900'}`}>{value}</span>
         {isHighest && (
-          <motion.span 
+          <motion.span
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
             className="text-green-500 bg-green-100 rounded-full p-0.5"

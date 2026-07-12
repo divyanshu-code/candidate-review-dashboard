@@ -10,7 +10,7 @@ import { openCandidateDetail } from '@/redux/slices/uiSlice';
 export default function CandidateCard({ candidate, variants }) {
   const dispatch = useDispatch();
   const selectedCandidateIds = useSelector((state) => state.comparison.selectedCandidateIds);
-  
+
   const isSelected = selectedCandidateIds.includes(candidate.id);
   const isCompareDisabled = !isSelected && selectedCandidateIds.length >= 3;
 
@@ -25,18 +25,15 @@ export default function CandidateCard({ candidate, variants }) {
     dispatch(openCandidateDetail(candidate.id));
   };
 
-
-
   return (
     <motion.div
       variants={variants}
       layout
       whileHover={{ y: -4, scale: 1.01 }}
-      className={`group bg-white/80 backdrop-blur-lg rounded-2xl border p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 cursor-pointer transition-all duration-300 ${
-        isSelected 
-          ? 'border-blue-400 bg-blue-50/50 shadow-[0_0_20px_rgba(59,130,246,0.15)] ring-1 ring-blue-400/50' 
+      className={`group bg-white/80 backdrop-blur-lg rounded-2xl border p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 cursor-pointer transition-all duration-300 ${isSelected
+          ? 'border-blue-400 bg-blue-50/50 shadow-[0_0_20px_rgba(59,130,246,0.15)] ring-1 ring-blue-400/50'
           : 'border-white/60 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_10px_30px_rgba(0,0,0,0.08)] hover:border-gray-200/80'
-      }`}
+        }`}
       onClick={handleCardClick}
     >
       {/* Compare Checkbox & Avatar/Name */}
@@ -50,7 +47,7 @@ export default function CandidateCard({ candidate, variants }) {
             className="peer w-6 h-6 rounded-md border-gray-300 text-blue-600 focus:ring-blue-500 focus:ring-offset-2 disabled:opacity-40 transition-all cursor-pointer shadow-sm"
           />
         </label>
-        
+
         <div className="flex items-center gap-4 min-w-0">
           <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center text-lg font-bold text-gray-700 shrink-0 shadow-inner">
             {candidate.avatarInitials}

@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "CAND-001",
+    "name": "Aarav Patel",
+    "college": "SRM Institute of Science and Technology",
+    "assignmentScore": 20,
+    "videoScore": 34,
+    "atsScore": 46,
+    "githubScore": 54,
+    "communicationScore": 34,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 0,
+      "stateHandling": 3,
+      "edgeCaseHandling": 0,
+      "responsiveness": 1,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 5,
+      "confidence": 2,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 3,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "AP"
+  },
+  {
+    "id": "CAND-002",
+    "name": "John Smith",
+    "college": "SRM Institute of Science and Technology",
+    "assignmentScore": 63,
+    "videoScore": 77,
+    "atsScore": 75,
+    "githubScore": 70,
+    "communicationScore": 79,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 4,
+      "stateHandling": 2,
+      "edgeCaseHandling": 3,
+      "responsiveness": 4,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 3,
+      "confidence": 0,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 5
+    },
+    "avatarInitials": "JS"
+  },
+  {
+    "id": "CAND-003",
+    "name": "Priya Sharma",
+    "college": "National University of Singapore",
+    "assignmentScore": 94,
+    "videoScore": 88,
+    "atsScore": 83,
+    "githubScore": 81,
+    "communicationScore": 100,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 0,
+      "stateHandling": 3,
+      "edgeCaseHandling": 4,
+      "responsiveness": 4,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 5,
+      "confidence": 3,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 0,
+      "communicationStrength": 3
+    },
+    "avatarInitials": "PS"
+  },
+  {
+    "id": "CAND-004",
+    "name": "Emily Davis",
+    "college": "National University of Singapore",
+    "assignmentScore": 43,
+    "videoScore": 22,
+    "atsScore": 49,
+    "githubScore": 53,
+    "communicationScore": 50,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 2,
+      "stateHandling": 0,
+      "edgeCaseHandling": 2,
+      "responsiveness": 0,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 3,
+      "confidence": 1,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "ED"
+  },
+  {
+    "id": "CAND-005",
+    "name": "Rohan Gupta",
+    "college": "MIT",
+    "assignmentScore": 63,
+    "videoScore": 79,
+    "atsScore": 67,
+    "githubScore": 60,
+    "communicationScore": 71,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 3,
+      "stateHandling": 3,
+      "edgeCaseHandling": 3,
+      "responsiveness": 0,
+      "accessibilityAwareness": 4
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 1,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 5,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "RG"
+  },
+  {
+    "id": "CAND-006",
+    "name": "Michael Johnson",
+    "college": "BITS Pilani",
+    "assignmentScore": 91,
+    "videoScore": 85,
+    "atsScore": 83,
+    "githubScore": 82,
+    "communicationScore": 97,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 3,
+      "componentStructure": 2,
+      "stateHandling": 5,
+      "edgeCaseHandling": 2,
+      "responsiveness": 1,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 5,
+      "confidence": 2,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 2
+    },
+    "avatarInitials": "MJ"
+  },
+  {
+    "id": "CAND-007",
+    "name": "Ananya Singh",
+    "college": "Harvard University",
+    "assignmentScore": 36,
+    "videoScore": 36,
+    "atsScore": 24,
+    "githubScore": 35,
+    "communicationScore": 51,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 2,
+      "stateHandling": 3,
+      "edgeCaseHandling": 1,
+      "responsiveness": 0,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 0,
+      "confidence": 1,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 3
+    },
+    "avatarInitials": "AS"
+  },
+  {
+    "id": "CAND-008",
+    "name": "Sarah Williams",
+    "college": "National University of Singapore",
+    "assignmentScore": 60,
+    "videoScore": 76,
+    "atsScore": 57,
+    "githubScore": 57,
+    "communicationScore": 64,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 3,
+      "stateHandling": 5,
+      "edgeCaseHandling": 5,
+      "responsiveness": 4,
+      "accessibilityAwareness": 3
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 0,
+      "architectureExplanation": 0,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "SW"
+  },
+  {
+    "id": "CAND-009",
+    "name": "Vikram Malhotra",
+    "college": "Manipal Institute of Technology",
+    "assignmentScore": 91,
+    "videoScore": 85,
+    "atsScore": 96,
+    "githubScore": 100,
+    "communicationScore": 84,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 5,
+      "stateHandling": 2,
+      "edgeCaseHandling": 0,
+      "responsiveness": 5,
+      "accessibilityAwareness": 3
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 1,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 0,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "VM"
+  },
+  {
+    "id": "CAND-010",
+    "name": "Jessica Brown",
+    "college": "BITS Pilani",
+    "assignmentScore": 48,
+    "videoScore": 30,
+    "atsScore": 38,
+    "githubScore": 27,
+    "communicationScore": 45,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 2,
+      "stateHandling": 4,
+      "edgeCaseHandling": 5,
+      "responsiveness": 5,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 3,
+      "architectureExplanation": 2,
+      "tradeoffReasoning": 3,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "JB"
+  },
+  {
+    "id": "CAND-011",
+    "name": "Karan Desai",
+    "college": "ETH Zurich",
+    "assignmentScore": 71,
+    "videoScore": 55,
+    "atsScore": 61,
+    "githubScore": 64,
+    "communicationScore": 56,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 3,
+      "stateHandling": 0,
+      "edgeCaseHandling": 2,
+      "responsiveness": 1,
+      "accessibilityAwareness": 4
+    },
+    "videoEvaluation": {
+      "clarity": 1,
+      "confidence": 1,
+      "architectureExplanation": 3,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 3
+    },
+    "avatarInitials": "KD"
+  },
+  {
+    "id": "CAND-012",
+    "name": "David Wilson",
+    "college": "Imperial College London",
+    "assignmentScore": 89,
+    "videoScore": 100,
+    "atsScore": 93,
+    "githubScore": 90,
+    "communicationScore": 96,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 0,
+      "componentStructure": 0,
+      "stateHandling": 1,
+      "edgeCaseHandling": 2,
+      "responsiveness": 3,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 3,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "DW"
+  },
+  {
+    "id": "CAND-013",
+    "name": "Neha Reddy",
+    "college": "NIT Trichy",
+    "assignmentScore": 54,
+    "videoScore": 22,
+    "atsScore": 55,
+    "githubScore": 22,
+    "communicationScore": 55,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 4,
+      "stateHandling": 2,
+      "edgeCaseHandling": 0,
+      "responsiveness": 0,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 1,
+      "confidence": 0,
+      "architectureExplanation": 0,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "NR"
+  },
+  {
+    "id": "CAND-014",
+    "name": "Daniel Taylor",
+    "college": "IIIT Hyderabad",
+    "assignmentScore": 64,
+    "videoScore": 75,
+    "atsScore": 64,
+    "githubScore": 73,
+    "communicationScore": 73,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 0,
+      "componentStructure": 4,
+      "stateHandling": 5,
+      "edgeCaseHandling": 3,
+      "responsiveness": 2,
+      "accessibilityAwareness": 2
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 5,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 3
+    },
+    "avatarInitials": "DT"
+  },
+  {
+    "id": "CAND-015",
+    "name": "Aditya Verma",
+    "college": "NIT Trichy",
+    "assignmentScore": 99,
+    "videoScore": 88,
+    "atsScore": 90,
+    "githubScore": 96,
+    "communicationScore": 84,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 2,
+      "stateHandling": 5,
+      "edgeCaseHandling": 1,
+      "responsiveness": 5,
+      "accessibilityAwareness": 2
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 5,
+      "architectureExplanation": 0,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 3
+    },
+    "avatarInitials": "AV"
+  },
+  {
+    "id": "CAND-016",
+    "name": "Laura Moore",
+    "college": "Manipal Institute of Technology",
+    "assignmentScore": 24,
+    "videoScore": 23,
+    "atsScore": 34,
+    "githubScore": 51,
+    "communicationScore": 20,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 5,
+      "stateHandling": 2,
+      "edgeCaseHandling": 3,
+      "responsiveness": 1,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 5,
+      "confidence": 5,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 5
+    },
+    "avatarInitials": "LM"
+  },
+  {
+    "id": "CAND-017",
+    "name": "Sneha Kapoor",
+    "college": "University of Cambridge",
+    "assignmentScore": 75,
+    "videoScore": 70,
+    "atsScore": 80,
+    "githubScore": 66,
+    "communicationScore": 73,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 0,
+      "componentStructure": 5,
+      "stateHandling": 2,
+      "edgeCaseHandling": 5,
+      "responsiveness": 2,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 3,
+      "confidence": 1,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "SK"
+  },
+  {
+    "id": "CAND-018",
+    "name": "James Anderson",
+    "college": "MIT",
+    "assignmentScore": 87,
+    "videoScore": 95,
+    "atsScore": 88,
+    "githubScore": 91,
+    "communicationScore": 97,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 5,
+      "stateHandling": 2,
+      "edgeCaseHandling": 1,
+      "responsiveness": 5,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 1,
+      "confidence": 3,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 3,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "JA"
+  },
+  {
+    "id": "CAND-019",
+    "name": "Arjun Iyer",
+    "college": "Caltech",
+    "assignmentScore": 37,
+    "videoScore": 24,
+    "atsScore": 31,
+    "githubScore": 47,
+    "communicationScore": 28,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 4,
+      "stateHandling": 4,
+      "edgeCaseHandling": 5,
+      "responsiveness": 1,
+      "accessibilityAwareness": 4
+    },
+    "videoEvaluation": {
+      "clarity": 0,
+      "confidence": 5,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 0,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "AI"
+  },
+  {
+    "id": "CAND-020",
+    "name": "Emma Thomas",
+    "college": "VIT Vellore",
+    "assignmentScore": 72,
+    "videoScore": 64,
+    "atsScore": 68,
+    "githubScore": 69,
+    "communicationScore": 56,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 2,
+      "stateHandling": 0,
+      "edgeCaseHandling": 5,
+      "responsiveness": 1,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 5,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 5
+    },
+    "avatarInitials": "ET"
+  },
+  {
+    "id": "CAND-021",
+    "name": "Rahul Nair",
+    "college": "Thapar Institute of Engineering and Technology",
+    "assignmentScore": 86,
+    "videoScore": 97,
+    "atsScore": 88,
+    "githubScore": 80,
+    "communicationScore": 88,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 0,
+      "componentStructure": 2,
+      "stateHandling": 5,
+      "edgeCaseHandling": 3,
+      "responsiveness": 2,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 1,
+      "confidence": 0,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 5,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "RN"
+  },
+  {
+    "id": "CAND-022",
+    "name": "Olivia Jackson",
+    "college": "VIT Vellore",
+    "assignmentScore": 52,
+    "videoScore": 20,
+    "atsScore": 29,
+    "githubScore": 48,
+    "communicationScore": 40,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 1,
+      "stateHandling": 3,
+      "edgeCaseHandling": 4,
+      "responsiveness": 2,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 4,
+      "architectureExplanation": 0,
+      "tradeoffReasoning": 5,
+      "communicationStrength": 3
+    },
+    "avatarInitials": "OJ"
+  },
+  {
+    "id": "CAND-023",
+    "name": "Kavya Menon",
+    "college": "Manipal Institute of Technology",
+    "assignmentScore": 75,
+    "videoScore": 57,
+    "atsScore": 80,
+    "githubScore": 61,
+    "communicationScore": 77,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 0,
+      "stateHandling": 4,
+      "edgeCaseHandling": 1,
+      "responsiveness": 1,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 3,
+      "confidence": 0,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 3,
+      "communicationStrength": 2
+    },
+    "avatarInitials": "KM"
+  },
+  {
+    "id": "CAND-024",
+    "name": "William White",
+    "college": "Stanford University",
+    "assignmentScore": 98,
+    "videoScore": 88,
+    "atsScore": 81,
+    "githubScore": 83,
+    "communicationScore": 81,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 3,
+      "stateHandling": 2,
+      "edgeCaseHandling": 5,
+      "responsiveness": 4,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 5,
+      "confidence": 4,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "WW"
+  },
+  {
+    "id": "CAND-025",
+    "name": "Rishi Ghosh",
+    "college": "Stanford University",
+    "assignmentScore": 49,
+    "videoScore": 33,
+    "atsScore": 31,
+    "githubScore": 34,
+    "communicationScore": 30,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 2,
+      "stateHandling": 4,
+      "edgeCaseHandling": 4,
+      "responsiveness": 4,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 3,
+      "architectureExplanation": 3,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "RG"
+  },
+  {
+    "id": "CAND-026",
+    "name": "Sophia Harris",
+    "college": "National University of Singapore",
+    "assignmentScore": 55,
+    "videoScore": 64,
+    "atsScore": 60,
+    "githubScore": 63,
+    "communicationScore": 79,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 3,
+      "componentStructure": 5,
+      "stateHandling": 0,
+      "edgeCaseHandling": 2,
+      "responsiveness": 4,
+      "accessibilityAwareness": 3
+    },
+    "videoEvaluation": {
+      "clarity": 3,
+      "confidence": 1,
+      "architectureExplanation": 3,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "SH"
+  },
+  {
+    "id": "CAND-027",
+    "name": "Meera Joshi",
+    "college": "VIT Vellore",
+    "assignmentScore": 83,
+    "videoScore": 90,
+    "atsScore": 82,
+    "githubScore": 80,
+    "communicationScore": 92,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 4,
+      "stateHandling": 4,
+      "edgeCaseHandling": 2,
+      "responsiveness": 4,
+      "accessibilityAwareness": 2
+    },
+    "videoEvaluation": {
+      "clarity": 5,
+      "confidence": 5,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "MJ"
+  },
+  {
+    "id": "CAND-028",
+    "name": "Matthew Martin",
+    "college": "Delhi Technological University",
+    "assignmentScore": 38,
+    "videoScore": 22,
+    "atsScore": 40,
+    "githubScore": 27,
+    "communicationScore": 21,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 0,
+      "componentStructure": 2,
+      "stateHandling": 1,
+      "edgeCaseHandling": 2,
+      "responsiveness": 1,
+      "accessibilityAwareness": 3
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 5,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "MM"
+  },
+  {
+    "id": "CAND-029",
+    "name": "Kabir Bose",
+    "college": "MIT",
+    "assignmentScore": 60,
+    "videoScore": 79,
+    "atsScore": 76,
+    "githubScore": 70,
+    "communicationScore": 75,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 0,
+      "stateHandling": 1,
+      "edgeCaseHandling": 5,
+      "responsiveness": 3,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 5,
+      "architectureExplanation": 2,
+      "tradeoffReasoning": 0,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "KB"
+  },
+  {
+    "id": "CAND-030",
+    "name": "Isabella Thompson",
+    "college": "SRM Institute of Science and Technology",
+    "assignmentScore": 97,
+    "videoScore": 84,
+    "atsScore": 93,
+    "githubScore": 91,
+    "communicationScore": 83,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 5,
+      "stateHandling": 3,
+      "edgeCaseHandling": 0,
+      "responsiveness": 2,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 0,
+      "confidence": 3,
+      "architectureExplanation": 3,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "IT"
+  },
+  {
+    "id": "CAND-031",
+    "name": "Aryan Rao",
+    "college": "National University of Singapore",
+    "assignmentScore": 49,
+    "videoScore": 43,
+    "atsScore": 36,
+    "githubScore": 30,
+    "communicationScore": 36,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 3,
+      "stateHandling": 1,
+      "edgeCaseHandling": 4,
+      "responsiveness": 2,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 3,
+      "confidence": 1,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "AR"
+  },
+  {
+    "id": "CAND-032",
+    "name": "Jacob Garcia",
+    "college": "National University of Singapore",
+    "assignmentScore": 72,
+    "videoScore": 58,
+    "atsScore": 80,
+    "githubScore": 77,
+    "communicationScore": 60,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 5,
+      "stateHandling": 4,
+      "edgeCaseHandling": 5,
+      "responsiveness": 3,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 1,
+      "confidence": 2,
+      "architectureExplanation": 0,
+      "tradeoffReasoning": 0,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "JG"
+  },
+  {
+    "id": "CAND-033",
+    "name": "Ishita Jain",
+    "college": "VIT Vellore",
+    "assignmentScore": 84,
+    "videoScore": 100,
+    "atsScore": 100,
+    "githubScore": 99,
+    "communicationScore": 84,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 2,
+      "stateHandling": 4,
+      "edgeCaseHandling": 1,
+      "responsiveness": 0,
+      "accessibilityAwareness": 3
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 0,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 5,
+      "communicationStrength": 3
+    },
+    "avatarInitials": "IJ"
+  },
+  {
+    "id": "CAND-034",
+    "name": "Ethan Martinez",
+    "college": "Imperial College London",
+    "assignmentScore": 40,
+    "videoScore": 34,
+    "atsScore": 44,
+    "githubScore": 38,
+    "communicationScore": 31,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 4,
+      "componentStructure": 4,
+      "stateHandling": 4,
+      "edgeCaseHandling": 1,
+      "responsiveness": 1,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 4,
+      "architectureExplanation": 2,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "EM"
+  },
+  {
+    "id": "CAND-035",
+    "name": "Siddharth Sen",
+    "college": "National University of Singapore",
+    "assignmentScore": 60,
+    "videoScore": 56,
+    "atsScore": 64,
+    "githubScore": 78,
+    "communicationScore": 72,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 4,
+      "stateHandling": 2,
+      "edgeCaseHandling": 2,
+      "responsiveness": 2,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 1,
+      "architectureExplanation": 2,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 5
+    },
+    "avatarInitials": "SS"
+  },
+  {
+    "id": "CAND-036",
+    "name": "Mia Robinson",
+    "college": "Thapar Institute of Engineering and Technology",
+    "assignmentScore": 98,
+    "videoScore": 97,
+    "atsScore": 86,
+    "githubScore": 81,
+    "communicationScore": 93,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 5,
+      "stateHandling": 1,
+      "edgeCaseHandling": 3,
+      "responsiveness": 0,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 0,
+      "confidence": 4,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "MR"
+  },
+  {
+    "id": "CAND-037",
+    "name": "Riya Das",
+    "college": "University of Toronto",
+    "assignmentScore": 51,
+    "videoScore": 34,
+    "atsScore": 32,
+    "githubScore": 32,
+    "communicationScore": 39,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 5,
+      "stateHandling": 2,
+      "edgeCaseHandling": 4,
+      "responsiveness": 0,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 4,
+      "architectureExplanation": 2,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "RD"
+  },
+  {
+    "id": "CAND-038",
+    "name": "Alexander Clark",
+    "college": "IIT Bombay",
+    "assignmentScore": 77,
+    "videoScore": 80,
+    "atsScore": 79,
+    "githubScore": 71,
+    "communicationScore": 56,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 0,
+      "stateHandling": 2,
+      "edgeCaseHandling": 0,
+      "responsiveness": 1,
+      "accessibilityAwareness": 3
+    },
+    "videoEvaluation": {
+      "clarity": 3,
+      "confidence": 2,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "AC"
+  },
+  {
+    "id": "CAND-039",
+    "name": "Varun Thakur",
+    "college": "University of Oxford",
+    "assignmentScore": 94,
+    "videoScore": 93,
+    "atsScore": 99,
+    "githubScore": 81,
+    "communicationScore": 95,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 1,
+      "stateHandling": 4,
+      "edgeCaseHandling": 4,
+      "responsiveness": 1,
+      "accessibilityAwareness": 3
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 4,
+      "architectureExplanation": 3,
+      "tradeoffReasoning": 5,
+      "communicationStrength": 2
+    },
+    "avatarInitials": "VT"
+  },
+  {
+    "id": "CAND-040",
+    "name": "Abigail Rodriguez",
+    "college": "Stanford University",
+    "assignmentScore": 29,
+    "videoScore": 20,
+    "atsScore": 35,
+    "githubScore": 38,
+    "communicationScore": 50,
+    "reviewStatus": "Pending",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 2,
+      "stateHandling": 3,
+      "edgeCaseHandling": 3,
+      "responsiveness": 1,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 5,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "AR"
+  },
+  {
+    "id": "CAND-041",
+    "name": "Tanvi Bhatia",
+    "college": "University of Cambridge",
+    "assignmentScore": 71,
+    "videoScore": 63,
+    "atsScore": 65,
+    "githubScore": 74,
+    "communicationScore": 65,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 0,
+      "componentStructure": 2,
+      "stateHandling": 3,
+      "edgeCaseHandling": 0,
+      "responsiveness": 5,
+      "accessibilityAwareness": 5
+    },
+    "videoEvaluation": {
+      "clarity": 1,
+      "confidence": 2,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 2
+    },
+    "avatarInitials": "TB"
+  },
+  {
+    "id": "CAND-042",
+    "name": "Christopher Lewis",
+    "college": "ETH Zurich",
+    "assignmentScore": 100,
+    "videoScore": 90,
+    "atsScore": 87,
+    "githubScore": 82,
+    "communicationScore": 86,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 0,
+      "componentStructure": 0,
+      "stateHandling": 0,
+      "edgeCaseHandling": 3,
+      "responsiveness": 1,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 0,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "CL"
+  },
+  {
+    "id": "CAND-043",
+    "name": "Yash Agarwal",
+    "college": "University of Oxford",
+    "assignmentScore": 44,
+    "videoScore": 31,
+    "atsScore": 52,
+    "githubScore": 30,
+    "communicationScore": 28,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 3,
+      "stateHandling": 1,
+      "edgeCaseHandling": 3,
+      "responsiveness": 4,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 5,
+      "confidence": 2,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "YA"
+  },
+  {
+    "id": "CAND-044",
+    "name": "Samantha Lee",
+    "college": "BITS Pilani",
+    "assignmentScore": 78,
+    "videoScore": 55,
+    "atsScore": 66,
+    "githubScore": 70,
+    "communicationScore": 78,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 3,
+      "stateHandling": 2,
+      "edgeCaseHandling": 2,
+      "responsiveness": 2,
+      "accessibilityAwareness": 0
+    },
+    "videoEvaluation": {
+      "clarity": 3,
+      "confidence": 0,
+      "architectureExplanation": 2,
+      "tradeoffReasoning": 3,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "SL"
+  },
+  {
+    "id": "CAND-045",
+    "name": "Pooja Mehta",
+    "college": "Imperial College London",
+    "assignmentScore": 96,
+    "videoScore": 96,
+    "atsScore": 92,
+    "githubScore": 80,
+    "communicationScore": 92,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 5,
+      "stateHandling": 0,
+      "edgeCaseHandling": 4,
+      "responsiveness": 5,
+      "accessibilityAwareness": 3
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 2,
+      "architectureExplanation": 4,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "PM"
+  },
+  {
+    "id": "CAND-046",
+    "name": "Daniel Walker",
+    "college": "IIT Bombay",
+    "assignmentScore": 23,
+    "videoScore": 29,
+    "atsScore": 51,
+    "githubScore": 38,
+    "communicationScore": 29,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 1,
+      "componentStructure": 4,
+      "stateHandling": 4,
+      "edgeCaseHandling": 2,
+      "responsiveness": 4,
+      "accessibilityAwareness": 1
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 1,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 2,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "DW"
+  },
+  {
+    "id": "CAND-047",
+    "name": "Amit Kumar",
+    "college": "VIT Vellore",
+    "assignmentScore": 73,
+    "videoScore": 73,
+    "atsScore": 79,
+    "githubScore": 71,
+    "communicationScore": 68,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 3,
+      "componentStructure": 1,
+      "stateHandling": 3,
+      "edgeCaseHandling": 3,
+      "responsiveness": 4,
+      "accessibilityAwareness": 2
+    },
+    "videoEvaluation": {
+      "clarity": 0,
+      "confidence": 0,
+      "architectureExplanation": 1,
+      "tradeoffReasoning": 4,
+      "communicationStrength": 4
+    },
+    "avatarInitials": "AK"
+  },
+  {
+    "id": "CAND-048",
+    "name": "Ava Hall",
+    "college": "Caltech",
+    "assignmentScore": 82,
+    "videoScore": 82,
+    "atsScore": 94,
+    "githubScore": 94,
+    "communicationScore": 85,
+    "reviewStatus": "Reviewed",
+    "assignmentEvaluation": {
+      "uiQuality": 2,
+      "componentStructure": 4,
+      "stateHandling": 2,
+      "edgeCaseHandling": 0,
+      "responsiveness": 2,
+      "accessibilityAwareness": 4
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 2,
+      "architectureExplanation": 5,
+      "tradeoffReasoning": 0,
+      "communicationStrength": 1
+    },
+    "avatarInitials": "AH"
+  },
+  {
+    "id": "CAND-049",
+    "name": "Shruti Pillai",
+    "college": "VIT Vellore",
+    "assignmentScore": 45,
+    "videoScore": 45,
+    "atsScore": 52,
+    "githubScore": 36,
+    "communicationScore": 31,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 5,
+      "componentStructure": 1,
+      "stateHandling": 2,
+      "edgeCaseHandling": 3,
+      "responsiveness": 4,
+      "accessibilityAwareness": 4
+    },
+    "videoEvaluation": {
+      "clarity": 2,
+      "confidence": 5,
+      "architectureExplanation": 2,
+      "tradeoffReasoning": 5,
+      "communicationStrength": 3
+    },
+    "avatarInitials": "SP"
+  },
+  {
+    "id": "CAND-050",
+    "name": "Joshua Allen",
+    "college": "University of Toronto",
+    "assignmentScore": 60,
+    "videoScore": 76,
+    "atsScore": 58,
+    "githubScore": 56,
+    "communicationScore": 63,
+    "reviewStatus": "In Progress",
+    "assignmentEvaluation": {
+      "uiQuality": 0,
+      "componentStructure": 3,
+      "stateHandling": 4,
+      "edgeCaseHandling": 0,
+      "responsiveness": 5,
+      "accessibilityAwareness": 2
+    },
+    "videoEvaluation": {
+      "clarity": 4,
+      "confidence": 2,
+      "architectureExplanation": 2,
+      "tradeoffReasoning": 1,
+      "communicationStrength": 0
+    },
+    "avatarInitials": "JA"
+  }
+]

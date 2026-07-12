@@ -4,7 +4,7 @@ A modern, high-performance web application designed for engineering hiring teams
 
 Built with an emphasis on a premium, frosted-glassmorphism UI and real-time reactive state.
 
-## 🚀 Features
+## Features
 
 - **Live Priority Scoring Engine**: Automatically re-calculates candidate priority (P0 to P3 bands) in real-time as you tweak their evaluation scores (Assignment, Video, ATS, GitHub, Communication).
 - **Advanced Filtering & Sorting**: Instantly filter the candidate roster by name, specific score thresholds, or review status, with debounced search functionality.
@@ -12,14 +12,14 @@ Built with an emphasis on a premium, frosted-glassmorphism UI and real-time reac
 - **Off-Canvas Evaluation Drawer**: Slide-in panel for deep-dive evaluations with interactive sliders that instantly dispatch state updates.
 - **Premium Aesthetics**: Built with an elegant, enterprise-grade UI featuring frosted glassmorphism (`backdrop-blur`), subtle mesh gradients, and buttery-smooth layout transitions.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: [Next.js 15 (App Router)](https://nextjs.org/)
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/)
 - **State Management**: [Redux Toolkit](https://redux-toolkit.js.org/) (Global normalized state)
 - **Animation**: [Framer Motion](https://www.framer.com/motion/)
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 /candidate-review-dashboard
@@ -52,7 +52,7 @@ Built with an emphasis on a premium, frosted-glassmorphism UI and real-time reac
     └── priorityEngine.js    # Pure function calculating unified P0-P3 weighting
 ```
 
-## 🏁 Getting Started
+## Getting Started
 
 First, install the dependencies:
 
@@ -72,7 +72,7 @@ yarn dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result. All mock candidate data is loaded locally from `/data/candidates.json`.
 
-## 🧠 Architecture Notes
+## Architecture Notes
 
 This application relies on a **"Source of Truth" model** in Redux. 
 `candidatesSlice.js` manages the core dataset. Whenever an evaluation score is updated via a component dispatcher, the slice synchronously re-runs the `priorityEngine.js` calculation to ensure the candidate's Priority Score and Level are always perfectly synced across the dashboard without the need for scattered `useEffect` hooks or stale state bugs.

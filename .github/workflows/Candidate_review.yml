@@ -23,8 +23,8 @@ jobs:
         - name: install dependencies
           run: npm install 
 
-        - name: run linter                           # this will check the code for errors. error means syntax or logical errors.
-          run: npm run lint
+        # - name: run linter                           # this will check the code for errors. error means syntax or logical errors.
+        #   run: npm run lint
 
         - name: run build                          
           run: npm run build

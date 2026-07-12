@@ -1,0 +1,32 @@
+name: candidate review dashboard
+
+on: 
+ push:
+    branches: [main]
+
+ pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+        - name: get the code 
+          uses: actions/checkout@v4
+
+        - name: setup nodejs
+          uses: actions/setup-node@v4
+          with:
+            node-version: '24'
+
+        - name: install dependencies
+          run: npm install 
+
+        - name: run linter                           # this will check the code for errors. error means syntax or logical errors.
+          run: npm run lint
+
+        - name: run build                          
+          run: npm run build
+
+        

@@ -89,8 +89,10 @@ export default function CandidateDetailPanel() {
                   <h2 className="text-xl font-bold text-gray-900 leading-tight">{candidate.name}</h2>
                   <p className="text-sm text-gray-500">{candidate.college}</p>
                   
-                  <div className="flex items-center gap-3 mt-2">
-                    <PriorityBadge level={candidate.priorityLevel} label={candidate.priorityLabel} />
+                  <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mt-2">
+                    <div>
+                      <PriorityBadge level={candidate.priorityLevel} label={candidate.priorityLabel} />
+                    </div>
                     <span className="text-xs font-medium text-gray-500">
                       Overall Score: <strong className="text-gray-900">{candidate.priorityScore}</strong>
                     </span>

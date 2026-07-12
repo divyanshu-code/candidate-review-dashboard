@@ -84,24 +84,24 @@ export default function ComparisonMode() {
               className="relative w-full max-w-5xl bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh]"
             >
               {/* Header */}
-              <div className="flex items-center justify-between p-6 border-b border-gray-100 bg-white">
-                <div>
-                  <h2 className="text-xl font-bold text-gray-900 leading-tight">Candidate Comparison</h2>
-                  <p className="text-sm text-gray-500 mt-1">Comparing {candidates.length} selected candidate{candidates.length > 1 ? 's' : ''}</p>
+              <div className="flex items-start sm:items-center justify-between p-4 sm:p-6 border-b border-gray-100 bg-white gap-2">
+                <div className="flex-1">
+                  <h2 className="text-lg sm:text-xl font-bold text-gray-900 leading-tight">Candidate Comparison</h2>
+                  <p className="text-xs sm:text-sm text-gray-500 mt-1">Comparing {candidates.length} selected candidate{candidates.length > 1 ? 's' : ''}</p>
                 </div>
-                <div className="flex items-center gap-6">
+                <div className="flex items-center gap-2 sm:gap-6 shrink-0">
                   <button
                     onClick={handleClearAll}
-                    className="text-sm font-semibold text-red-600 hover:text-red-700 transition-colors px-3 py-1.5 rounded-lg hover:bg-red-50"
+                    className="whitespace-nowrap text-xs sm:text-sm font-semibold text-red-600 hover:text-red-700 transition-colors px-2 py-1.5 sm:px-3 sm:py-1.5 rounded-lg hover:bg-red-50"
                   >
                     Clear All
                   </button>
                   <button
                     onClick={() => setIsOpen(false)}
-                    className="p-2 rounded-full bg-gray-50 hover:bg-gray-100 text-gray-500 transition-colors border border-gray-200"
+                    className="p-1.5 sm:p-2 rounded-full bg-gray-50 hover:bg-gray-100 text-gray-500 transition-colors border border-gray-200 shrink-0"
                     aria-label="Close comparison"
                   >
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
                     </svg>
                   </button>

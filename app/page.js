@@ -35,20 +35,21 @@ export default function DashboardPage() {
       <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjwvc3ZnPg==')] opacity-[0.4] pointer-events-none" />
 
       <header className="sticky top-0 z-30 bg-white/70 backdrop-blur-2xl border-b border-slate-200/80 shadow-[0_2px_20px_rgba(0,0,0,0.02)]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-3 w-full sm:w-auto">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-2 sm:gap-4">
+          <div className="flex items-center gap-2 sm:gap-3">
 
             <div>
-              <h1 className="text-xl font-bold tracking-tight text-gray-900 leading-none">
+              <h1 className="text-md sm:text-xl font-bold tracking-tight text-gray-900 leading-none">
                 Candidate Review Dashboard
               </h1>
 
             </div>
           </div>
 
-          <div className="flex items-center gap-2 text-sm text-gray-600 font-medium w-full sm:w-auto justify-end">
+          <div className="flex items-center gap-2 text-sm sm:text-sm text-gray-600 font-medium">
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-            Live Sync Active
+            <span className="hidden sm:inline">Live Sync Active</span>
+            <span className="sm:hidden">Live Sync Active</span>
           </div>
         </div>
       </header>
